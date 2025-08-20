@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cà Phê Bình Đẳng</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>☕ Cà Phê Bình Đẳng</h1>
+    <p>Nơi lan tỏa thông điệp bình đẳng giới qua từng tách cà phê</p>
+  </header>
+
+  <main>
+    <section class="menu">
+      <h2>MENU – CÀ PHÊ BÌNH ĐẲNG GIỚI</h2>
+      <ul id="menu-list"></ul>
+    </section>
+
+    <section class="promo">
+      <h2>Chương trình khuyến mãi</h2>
+      <div id="promo-list"></div>
+    </section>
+
+    <section class="order">
+      <h2>Đặt bàn</h2>
+      <form id="order-form">
+        <label>Tên của bạn: <input type="text" name="name" required /></label><br />
+        <label>Số điện thoại: <input type="tel" name="phone" required /></label><br />
+        <label>Số người: <input type="number" name="people" min="1" required /></label><br />
+        <button type="submit">Xác nhận đặt bàn</button>
+      </form>
+    </section>
+
+    <section class="bill">
+      <h2>Hóa đơn</h2>
+      <p id="bill-details">Chưa có đơn hàng.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Cà Phê Bình Đẳng – Lan tỏa yêu thương & công bằng</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
